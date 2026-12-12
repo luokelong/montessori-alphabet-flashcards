@@ -1010,7 +1010,7 @@ export default function App() {
 
   return (
     <WorkspaceLayout
-      toolTitle="Montessori Alphabet Flashcards"
+      toolTitle="Montessori Alphabet Flashcards Maker"
       toolSubtitle="Two-color A–Z phonics cards with vector icons"
       paper={paper}
       pageCount={pageCount}

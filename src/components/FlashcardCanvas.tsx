@@ -327,7 +327,7 @@ export function FlashcardCanvas({
               preserveAspectRatio="xMidYMid meet"
               className="w-full h-auto block"
               role="img"
-              aria-label={`Montessori Alphabet Flashcards (${pageRangeLabel}) - Page ${pageNumber} of ${pageCount}`}
+              aria-label={`Montessori Alphabet Flashcards Maker (${pageRangeLabel}) - Page ${pageNumber} of ${pageCount}`}
             >
               {/* Full-bleed flat sheet background */}
               <rect x={0} y={0} width={widthPt} height={heightPt} fill={palette.pageFill} />
@@ -342,7 +342,7 @@ export function FlashcardCanvas({
                 fontWeight={700}
                 dominantBaseline="alphabetic"
               >
-                {`Montessori Alphabet Flashcards · ${pageRangeLabel}`}
+                {`Montessori Alphabet Flashcards Maker · ${pageRangeLabel}`}
               </text>
 
               {/* Right-aligned Montessori Color Key */}

@@ -1,6 +1,6 @@
-# Montessori Alphabet Flashcards
+# Montessori Alphabet Flashcards Maker
 
-Create crisp, print-ready Montessori two-color alphabet flashcards right in your browser—no design software required. **Montessori Alphabet Flashcards** pairs all 26 Latin letters (A–Z) with authentic vowel/consonant color coding, 52 matched phonics word-and-icon presets (two illustrated choices per letter), flexible sheet layouts, and four curated print themes for US Letter and A4 paper.
+Create crisp, print-ready Montessori two-color alphabet flashcards right in your browser—no design software required. **Montessori Alphabet Flashcards Maker** pairs all 26 Latin letters (A–Z) with authentic vowel/consonant color coding, 52 matched phonics word-and-icon presets (two illustrated choices per letter), flexible sheet layouts, and four curated print themes for US Letter and A4 paper.
 
 ## Key Features
 
@@ -69,4 +69,4 @@ For sturdy handheld cards, print on **65–110 lb (176–300 gsm) matte white ca
 
 ## Keywords
 
-Montessori alphabet flashcards, printable ABC flashcards, two-color Montessori letters, vowel consonant flashcards, printable phonics cards, A to Z flashcards PDF, Montessori sandpaper letter cards, US Letter alphabet flashcards, A4 printable flashcards, vector PDF flashcards, PrintReadyTool
+Montessori alphabet flashcards Maker, printable ABC flashcards, two-color Montessori letters, vowel consonant flashcards, printable phonics cards, A to Z flashcards PDF, Montessori sandpaper letter cards, US Letter alphabet flashcards, A4 printable flashcards, vector PDF flashcards, PrintReadyTool
